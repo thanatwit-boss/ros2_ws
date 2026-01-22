@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+3cd8a04cda193478cf975e0058f8545d uagent-prefix/src/uagent-stamp/uagent-download
+dd581b103796ab8a31ae9f6a6c889f81 uagent-prefix/src/uagent-stamp/uagent-mkdir
+ac6a4c9dea365b6782cc84d8bdde782c uagent-prefix/src/uagent-stamp/uagent-patch
+33c4bc2190c42073017c6a5ebe51b055 uagent-prefix/src/uagent-stamp/uagent-update

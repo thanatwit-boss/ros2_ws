@@ -1,0 +1,4 @@
+Invoking command in '/home/museum/ros2_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/museum/ros2_ws/install/robot_gui:/opt/ros/humble /usr/bin/cmake --build /home/museum/ros2_ws/build/micro_ros_msgs -- -j2 -l2
+Invoked command in '/home/museum/ros2_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/museum/ros2_ws/install/robot_gui:/opt/ros/humble /usr/bin/cmake --build /home/museum/ros2_ws/build/micro_ros_msgs -- -j2 -l2
+Invoking command in '/home/museum/ros2_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/museum/ros2_ws/install/robot_gui:/opt/ros/humble /usr/bin/cmake --install /home/museum/ros2_ws/build/micro_ros_msgs
+Invoked command in '/home/museum/ros2_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/museum/ros2_ws/install/robot_gui:/opt/ros/humble /usr/bin/cmake --install /home/museum/ros2_ws/build/micro_ros_msgs

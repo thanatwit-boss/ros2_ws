@@ -1,0 +1,21 @@
+[0.514s] Invoking command in '/home/museum/ros2_ws/src/robot_gui': PYTHONPATH=/home/museum/ros2_ws/build/robot_gui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/museum/ros2_ws/install/robot_gui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_gui build --build-base /home/museum/ros2_ws/build/robot_gui/build install --record /home/museum/ros2_ws/build/robot_gui/install.log --single-version-externally-managed install_data
+[0.652s] running egg_info
+[0.653s] writing ../../build/robot_gui/robot_gui.egg-info/PKG-INFO
+[0.654s] writing dependency_links to ../../build/robot_gui/robot_gui.egg-info/dependency_links.txt
+[0.654s] writing entry points to ../../build/robot_gui/robot_gui.egg-info/entry_points.txt
+[0.654s] writing requirements to ../../build/robot_gui/robot_gui.egg-info/requires.txt
+[0.654s] writing top-level names to ../../build/robot_gui/robot_gui.egg-info/top_level.txt
+[0.656s] reading manifest file '../../build/robot_gui/robot_gui.egg-info/SOURCES.txt'
+[0.656s] writing manifest file '../../build/robot_gui/robot_gui.egg-info/SOURCES.txt'
+[0.657s] running build
+[0.657s] running build_py
+[0.657s] running install
+[0.657s] running install_lib
+[0.659s] running install_data
+[0.659s] running install_egg_info
+[0.660s] removing '/home/museum/ros2_ws/install/robot_gui/lib/python3.10/site-packages/robot_gui-0.0.0-py3.10.egg-info' (and everything under it)
+[0.661s] Copying ../../build/robot_gui/robot_gui.egg-info to /home/museum/ros2_ws/install/robot_gui/lib/python3.10/site-packages/robot_gui-0.0.0-py3.10.egg-info
+[0.662s] running install_scripts
+[0.676s] Installing robot_gui script to /home/museum/ros2_ws/install/robot_gui/lib/robot_gui
+[0.677s] writing list of installed files to '/home/museum/ros2_ws/build/robot_gui/install.log'
+[0.694s] Invoked command in '/home/museum/ros2_ws/src/robot_gui' returned '0': PYTHONPATH=/home/museum/ros2_ws/build/robot_gui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/museum/ros2_ws/install/robot_gui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_gui build --build-base /home/museum/ros2_ws/build/robot_gui/build install --record /home/museum/ros2_ws/build/robot_gui/install.log --single-version-externally-managed install_data
